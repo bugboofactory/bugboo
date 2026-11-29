@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="brand/master/bugboo-horizontal-color-light.svg" alt="Bugboo" width="360">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/master/bugboo-horizontal-color-dark.svg">
+    <img src="brand/master/bugboo-horizontal-color-light.svg" alt="Bugboo" width="360">
+  </picture>
 </p>
 
 <p align="center"><b>Issues in. Merged PRs out.</b></p>

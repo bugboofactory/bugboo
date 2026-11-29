@@ -11,8 +11,6 @@ Bugboo is an agent-run pull request factory. Point it at a GitHub issue and its 
 
 > **Status:** private, pre-launch. Code coming soon. Site: [bugboo.dev](https://bugboo.dev)
 
-## Brand
-Logo, colours, fonts and usage rules live in the [brand kit repo](https://github.com/bugboofactory/bugboo-brandkit) (maintainers only).
 
 ## License
 Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The Bugboo name and logo are trademarks and are not covered by the license.
